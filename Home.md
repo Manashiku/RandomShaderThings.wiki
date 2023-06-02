@@ -1,0 +1,1 @@
+This is where I will do more detailed write ups about the things i post in this repo
